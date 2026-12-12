@@ -156,7 +156,7 @@
       .map(([value, name]) => `<option value="${value}" ${value === lang ? 'selected' : ''}>${name}</option>`).join('');
     const brand = image(data.settings.logo, 'MCSA') + `
       <span>
-        <b>Monash Chinese Students Association</b>
+        <b>Monash University Chinese Students And Scholars Association</b>
         <small>${ui('蒙纳士大学中国学生学者联合会', 'Monash University Chinese Students And Scholars Association', '蒙納士大學中國學生會')}</small>
       </span>`;
 
