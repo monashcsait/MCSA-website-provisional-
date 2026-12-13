@@ -1975,9 +1975,9 @@ window.MCSA_DATA = {
         "en": "Alan"
       },
       "role": {
-        "en": "Vice President External",
-        "hant": "對外副主席",
-        "zh": "对外副主席"
+        "en": "Vice President of External Affairs",
+        "hant": "外務副主席",
+        "zh": "外务副主席"
       },
       "tags": [],
       "url": ""
@@ -1995,9 +1995,9 @@ window.MCSA_DATA = {
         "en": "Jocelyn"
       },
       "role": {
-        "en": "Vice President Internal",
-        "hant": "對內副主席",
-        "zh": "对内副主席"
+        "en": "Executive Vice President",
+        "hant": "常務副主席",
+        "zh": "常务副主席"
       },
       "tags": [],
       "url": ""
@@ -2046,9 +2046,9 @@ window.MCSA_DATA = {
             "zh": "盛一禾"
           },
           "role": {
-            "en": "Vice President External",
-            "hant": "對外副主席",
-            "zh": "对外副主席"
+            "en": "Vice President of External Affairs",
+            "hant": "外務副主席",
+            "zh": "外务副主席"
           },
           "tags": [],
           "url": ""
@@ -2066,9 +2066,9 @@ window.MCSA_DATA = {
             "zh": "黄希诺"
           },
           "role": {
-            "en": "Vice President Internal",
-            "hant": "對內副主席",
-            "zh": "对内副主席"
+            "en": "Executive Vice President",
+            "hant": "常務副主席",
+            "zh": "常务副主席"
           },
           "tags": [],
           "url": ""
