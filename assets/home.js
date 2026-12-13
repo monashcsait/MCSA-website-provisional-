@@ -102,11 +102,11 @@
     const detailLink = !department ? '' : department.url
       ? a(department.url, esc(label) + ' →', 'button primary department-link')
       : `<button class="button primary department-link" type="button" disabled
-          ="${ui('请在后台设置此部门的超链接','Add this department’s link in the CMS','請在後台設定此部門的超連結')}">${esc(label)} →</button>`;
+         title="${ui('请在后台设置此部门的超链接','Add this department’s link in the CMS','請在後台設定此部門的超連結')}">${esc(label)} →</button>`;
     return `
       <span class="detail-kicker">${department ? ui('部门详情','DEPARTMENT DETAIL','部門詳情') : ui('蒙纳士大学中国学生学者联合会','Monash UniversityChinese Student and Scholars Association','蒙納士大學中國學生學者聯合會')}</span>
       <h3>${esc(t(department?.name || settings.departmentOverview))}</h3>
-      <p>${esc(t(department?.intro || settings.departmentOverview))}</p>
+      <p>${esc(t(department?.intro || settings.departmentOverviewTitle))}</p>
       <div class="department-pills">${pills(t(department?.keywords || settings.departmentOverviewTags),esc)}</div>
       ${detailLink}`;
   }
@@ -121,7 +121,7 @@
     const item = (department, duplicate) => `
       <button class="department-choice" type="button" data-department="${esc(department.id)}"
         ${duplicate ? 'tabindex="-1" aria-hidden="true"' : 'aria-pressed="false"'}>
-        <span class="department-choice-">${esc(t(department.name))}</span>
+        <span class="department-choice-title">${esc(t(department.name))}</span>
         <span class="department-choice-summary">${esc(t(department.keywords)).replace(/[|｜]/g,' · ')}</span>
         <span class="department-choice-arrow" aria-hidden="true">→</span>
       </button>`;
@@ -172,7 +172,7 @@
     }).join('');
     return `
       <section id="contact" class="section contact-section">
-        ${heading(t(data.pages.contact.),paragraphs(data.pages.contact.paragraphs))}
+        ${heading(t(data.pages.contact.title),paragraphs(data.pages.contact.paragraphs))}
         <div class="social-grid">${cards}</div>
         <div class="social-accounts">
           ${accounts.map(platform=>`<p><strong>${esc(t(platform.name))}</strong> ${platform.url?a(platform.url,esc(platform.account)):esc(platform.account)}</p>`).join('')}
