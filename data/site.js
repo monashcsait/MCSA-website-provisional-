@@ -2090,7 +2090,7 @@ window.MCSA_DATA = {
       "role": { "zh": "主席", "hant": "主席", "en": "President" }
     },
     {
-      "image": "images/PanCongYan.png",
+      "image": "images/PanCongyan.png",
       "name": { "zh": "潘琮砚", "hant": "潘琮硯", "en": "Eason" },
       "role": {
         "zh": "外务副主席",
@@ -2105,8 +2105,8 @@ window.MCSA_DATA = {
         "zh": "常务副主席",
         "hant": "常務副主席",
         "en": "Executive Vice President"
-      }
-    }
+       }
+     }
+   ]
   ]
- } 
 };
