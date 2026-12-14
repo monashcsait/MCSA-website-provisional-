@@ -2098,7 +2098,7 @@ window.MCSA_DATA = {
           }
         },
         {
-          "image": "images/PanCongYan.png",
+          "image": "images/PanCongyan.png",
           "name": {
             "zh": "潘琮砚",
             "hant": "潘琮硯",
