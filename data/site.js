@@ -2076,24 +2076,36 @@ window.MCSA_DATA = {
       ]
     },
     {
-      "id": "item-7a9d6cbd-d391-491a-8ea5-b00ed7287aef",
-      "members": [],
-      "name": {
-        "en": "",
-        "hant": "",
-        "zh": ""
-      },
-      "year": 2025
+  "id": "presidium-2025-2026",
+  "year": 2026,
+  "name": {
+    "zh": "2025–2026 届主席团",
+    "hant": "2025–2026 屆主席團",
+    "en": "2025–2026 Presidium"
+  },
+  "members": [
+    {
+      "image": "images/LiXinrui.png",
+      "name": { "zh": "李欣芮", "hant": "李欣芮", "en": "Carol" },
+      "role": { "zh": "主席", "hant": "主席", "en": "President" }
     },
     {
-      "id": "item-0f909752-fd90-4d99-b35b-593581e79087",
-      "members": [],
-      "name": {
-        "en": "",
-        "hant": "",
-        "zh": ""
-      },
-      "year": 2025
+      "image": "images/PanCongYan.png",
+      "name": { "zh": "潘琮砚", "hant": "潘琮硯", "en": "Eason" },
+      "role": {
+        "zh": "外务副主席",
+        "hant": "外務副主席",
+        "en": "Vice President for External Affairs"
+      }
+    },
+    {
+      "image": "images/President-pan-yue.jpg",
+      "name": { "zh": "潘玥", "hant": "潘玥", "en": "Moon" },
+      "role": {
+        "zh": "常务副主席",
+        "hant": "常務副主席",
+        "en": "Executive Vice President"
+      }
     }
   ]
 };
